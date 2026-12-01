@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generation": 57,
-  "publishedAtUtc": "2026-11-27T14:32:24Z",
+  "generation": 59,
+  "publishedAtUtc": "2026-12-01T01:21:20Z",
   "validUntilUtc": "9999-12-31T23:59:59Z",
   "entries": [
     {
@@ -90,9 +90,9 @@
       "contractVersion": 5,
       "enabled": true,
       "minAppBuild": 17,
-      "revision": 8,
-      "tag": "data-c5-r8",
-      "sha256": "93a42919e9fa66538c258cd83231a69dba1c7b77802eac91eaa1eca5874208e2"
+      "revision": 10,
+      "tag": "data-c5-r10",
+      "sha256": "d18f8cc0df3d04c299b4690706ab4e3d3fb9018f3640345d660f2a3b74679927"
     }
   ]
 }
