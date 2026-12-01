@@ -81,9 +81,9 @@
       "contractVersion": 5,
       "enabled": true,
       "minAppBuild": 46,
-      "revision": 7,
-      "tag": "data-c5-r7",
-      "sha256": "0116e388b6f333197f02b219935893ff1b6ecb046acee87064d48e11e9e84a30"
+      "revision": 9,
+      "tag": "data-c5-r9",
+      "sha256": "433051207bc3a9e261b186562ed2cd4922227c8c8f96655a7714b909c93415ab"
     },
     {
       "platform": "ios",
