@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generation": 63,
-  "publishedAtUtc": "2026-12-04T04:28:14Z",
+  "generation": 64,
+  "publishedAtUtc": "2026-12-11T09:23:59Z",
   "validUntilUtc": "9999-12-31T23:59:59Z",
   "entries": [
     {
@@ -111,6 +111,24 @@
       "revision": 3,
       "tag": "data-c6-r3",
       "sha256": "941383689f26255b9adefdb81bc01c5355a71eba28ffc84e1ec32d0beb442a1c"
+    },
+    {
+      "platform": "android",
+      "contractVersion": 7,
+      "enabled": true,
+      "minAppBuild": 52,
+      "revision": 1,
+      "tag": "data-c7-r1",
+      "sha256": "fae95d4dbc1bc414465842fdac19327de0f6ecfa5e1651ca843c1b6cdf8cbc76"
+    },
+    {
+      "platform": "ios",
+      "contractVersion": 7,
+      "enabled": true,
+      "minAppBuild": 29,
+      "revision": 1,
+      "tag": "data-c7-r1",
+      "sha256": "fae95d4dbc1bc414465842fdac19327de0f6ecfa5e1651ca843c1b6cdf8cbc76"
     }
   ]
 }
