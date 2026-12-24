@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generation": 72,
-  "publishedAtUtc": "2026-12-24T10:21:03Z",
+  "generation": 73,
+  "publishedAtUtc": "2026-12-24T10:48:04Z",
   "validUntilUtc": "9999-12-31T23:59:59Z",
   "entries": [
     {
@@ -153,18 +153,18 @@
       "contractVersion": 9,
       "enabled": true,
       "minAppBuild": 60,
-      "revision": 2,
-      "tag": "data-c9-r2",
-      "sha256": "439e313893f599df8795795827db417436972e740131b11a186a109f59cd574f"
+      "revision": 3,
+      "tag": "data-c9-r3",
+      "sha256": "facf4952a5d4a02fd225a2191836148e35da5f151a732889f35de7da8d51834f"
     },
     {
       "platform": "ios",
       "contractVersion": 9,
       "enabled": true,
       "minAppBuild": 17,
-      "revision": 2,
-      "tag": "data-c9-r2",
-      "sha256": "439e313893f599df8795795827db417436972e740131b11a186a109f59cd574f"
+      "revision": 3,
+      "tag": "data-c9-r3",
+      "sha256": "facf4952a5d4a02fd225a2191836148e35da5f151a732889f35de7da8d51834f"
     }
   ]
 }
