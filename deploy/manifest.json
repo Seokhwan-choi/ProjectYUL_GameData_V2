@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generation": 74,
-  "publishedAtUtc": "2026-12-25T06:24:41Z",
+  "generation": 75,
+  "publishedAtUtc": "2026-12-27T23:00:02Z",
   "validUntilUtc": "9999-12-31T23:59:59Z",
   "entries": [
     {
@@ -134,7 +134,7 @@
       "platform": "android",
       "contractVersion": 8,
       "enabled": true,
-      "minAppBuild": 56,
+      "minAppBuild": 63,
       "revision": 4,
       "tag": "data-c8-r4",
       "sha256": "c1fa0479f45fc6a0893e0109ed3b5a1ac8370dc247f5d4c272c973e597c16758"
