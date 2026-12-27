@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generation": 75,
-  "publishedAtUtc": "2026-12-27T23:00:02Z",
+  "generation": 76,
+  "publishedAtUtc": "2026-12-27T23:00:08Z",
   "validUntilUtc": "9999-12-31T23:59:59Z",
   "entries": [
     {
@@ -143,7 +143,7 @@
       "platform": "ios",
       "contractVersion": 8,
       "enabled": true,
-      "minAppBuild": 17,
+      "minAppBuild": 38,
       "revision": 4,
       "tag": "data-c8-r4",
       "sha256": "c1fa0479f45fc6a0893e0109ed3b5a1ac8370dc247f5d4c272c973e597c16758"
